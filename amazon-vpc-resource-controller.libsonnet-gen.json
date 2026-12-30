@@ -1,0 +1,10 @@
+{
+  "description": "amazon-vpc-resource-controller jsonnet library",
+  "groups": "vpcresources.k8s.aws",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/aws/amazon-vpc-resource-controller-k8s",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
